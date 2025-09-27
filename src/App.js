@@ -1,4 +1,14 @@
-import logo from './logo.svg';
+import './App.css';
+import WeeklyMealRecipes from './weeklymealrecipes';
+
+function App() {
+  
+    return (<WeeklyMealRecipes />);
+}
+
+export default App;
+
+/*import logo from './logo.svg';
 import './App.css';
 
 function App() {
@@ -23,3 +33,4 @@ function App() {
 }
 
 export default App;
+*/
